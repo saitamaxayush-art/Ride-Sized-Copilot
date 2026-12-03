@@ -1,4 +1,4 @@
-# 🚇 Ride-Sized Copilot
+# Ride-Sized Copilot
 
 ### Clear your GitHub backlog before your stop.
 
@@ -8,40 +8,40 @@ Built for the **Puneri Metro Hackathon** (GDG Pune DevFest, Build with Gemini).
 
 [![Watch the demo](video/preview.png)](video/Ride-Sized_Copilot_Demo.mp4)
 
-| 🎬 [Demo video](video/Ride-Sized_Copilot_Demo.mp4) | 📊 [Pitch deck](pitch-deck/Ride-Sized_Copilot_Pitch_Deck.pdf) |
-|:---:|:---:|
+| [Demo video](video/Ride-Sized_Copilot_Demo.mp4) | [Pitch deck](pitch-deck/Ride-Sized_Copilot_Pitch_Deck.pdf) | [Roadmap](roadmap.md) |
+|:---:|:---:|:---:|
 
 ---
 
-## 📌 Contents
+## Contents
 
-- [The problem](#-the-problem)
-- [The solution](#-the-solution)
-- [How it works](#-how-it-works)
-- [Example ride](#-example-ride)
-- [Safety](#-safety)
-- [Tech stack](#-tech-stack)
-- [Repository layout](#-repository-layout)
+- [The problem](#the-problem)
+- [The solution](#the-solution)
+- [How it works](#how-it-works)
+- [Example ride](#example-ride)
+- [Safety](#safety)
+- [Tech stack](#tech-stack)
+- [Repository layout](#repository-layout)
 
 ---
 
-## ❓ The problem
+## The problem
 
 Your metro ride is **38 minutes**.
 
-- 🧍 You are standing.
-- ✋ You have one free hand.
-- 💻 You have no laptop.
+- You are standing.
+- You have one free hand.
+- You have no laptop.
 
 Your GitHub backlog is waiting, but it is hard to handle on a phone and hard to tell what fits into the ride.
 
 ---
 
-## 💡 The solution
+## The solution
 
 Say where you are going:
 
-> 🎙️ *"Give me updates. Going to Hinjewadi."*
+> *"Give me updates. Going to Hinjewadi."*
 
 Ride-Sized Copilot then:
 
@@ -52,7 +52,7 @@ Ride-Sized Copilot then:
 
 ---
 
-## ⚙️ How it works
+## How it works
 
 **Route:** Shivajinagar → Pune University → Baner → Balewadi → Wakad Chowk → Hinjewadi
 
@@ -68,21 +68,21 @@ Ride-Sized Copilot then:
 
 ---
 
-## 🗺️ Example ride
+## Example ride
 
 *Sample data from the demo.*
 
-### ✅ Done on the train
+### Done on the train
 
 | Item | Task | Time | How |
 |---|---|:---:|:---:|
-| PR #138 | Answer a question about the retry limit | 5 min | 🎙️ Voice |
-| Issue #61 | Label a misaligned login button | 2 min | 🎙️ Voice |
-| PR #142 | Review and approve a rate limit on `/login` | 8 min | 🎙️ Voice |
-| Issue #57 | Fix a README typo (draft PR #146) | 6 min | 🎙️ Voice |
-| PR #145 | Merge an approved PR | 3 min | 👆 Tap |
+| PR #138 | Answer a question about the retry limit | 5 min | Voice |
+| Issue #61 | Label a misaligned login button | 2 min | Voice |
+| PR #142 | Review and approve a rate limit on `/login` | 8 min | Voice |
+| Issue #57 | Fix a README typo (draft PR #146) | 6 min | Voice |
+| PR #145 | Merge an approved PR | 3 min | Tap |
 
-### 🖥️ Held for your desk
+### Held for your desk
 
 | Item | Task | Time |
 |---|---|:---:|
@@ -91,7 +91,7 @@ Ride-Sized Copilot then:
 
 ---
 
-## 🔒 Safety
+## Safety
 
 - **Read-back first:** a spoken comment is repeated and sent only after you say "yes".
 - **Tap to merge:** voice alone can never merge.
@@ -100,7 +100,7 @@ Ride-Sized Copilot then:
 
 ---
 
-## 🧰 Tech stack
+## Tech stack
 
 | Technology | Role |
 |---|---|
@@ -111,11 +111,12 @@ Ride-Sized Copilot then:
 
 ---
 
-## 📁 Repository layout
+## Repository layout
 
 ```
 Ride-Sized-Copilot/
 ├── README.md
+├── roadmap.md
 ├── pitch-deck/
 │   └── Ride-Sized_Copilot_Pitch_Deck.pdf
 └── video/
